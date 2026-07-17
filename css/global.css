@@ -227,7 +227,7 @@ img {
 }
 
 .brand-logo-icon {
-  height: 36px;
+  height: 42px;
   width: auto;
   object-fit: contain;
   border-radius: 8px;
@@ -328,7 +328,7 @@ img {
 }
 
 .footer-logo .brand-logo-icon {
-  height: 36px;
+  height: 42px;
   width: auto;
   object-fit: contain;
   border-radius: 8px;
@@ -491,6 +491,18 @@ img {
 [data-theme="dark"] .brand-text-name .text-gradient {
   -webkit-text-fill-color: transparent !important;
   color: var(--accent-color);
+}
+
+/* Ensure blue gradient text is visible in dark mode against bright hero images */
+[data-theme="dark"] .about-hero .text-gradient,
+[data-theme="dark"] .services-hero .text-gradient,
+[data-theme="dark"] .pricing-hero .text-gradient,
+[data-theme="dark"] .blog-hero .text-gradient,
+[data-theme="dark"] .hero-1 .text-gradient,
+[data-theme="dark"] .hero-2 .text-gradient {
+  background: none !important;
+  -webkit-text-fill-color: var(--text-primary) !important;
+  color: var(--text-primary) !important;
 }
 .dropdown-item:hover, .dropdown-item:focus { background-color: rgba(128,128,128,0.2) !important; color: var(--accent-color) !important; }
 .social-icons a.social-twitter:hover {

@@ -4,9 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alex Carter | Copywriting Services</title>
-    <link rel="icon" href="img/favicon.ico" sizes="any">
-  <link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
-  <link rel="icon" href="img/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="icon" href="img/logo-icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <meta name="description" content="Copywriting services for scaling businesses.">
   
@@ -28,7 +26,7 @@
       position: absolute;
       inset: 0;
       background: var(--bg-primary);
-      opacity: 0.85;
+      opacity: 0.5;
       z-index: 0;
     }
 
@@ -174,10 +172,10 @@
     @media (max-width: 991px) {
       .process-track { flex-direction: column; }
       .process-track::before {
-        top: 0; left: 40px; width: 2px; height: 100%;
+        top: 0; left: calc(1rem + 29px); width: 2px; height: 100%;
       }
       .h-step { width: 100%; text-align: left; display: flex; align-items: center; margin-bottom: 2rem; }
-      .h-step-icon { margin: 0 2rem 0 0; }
+      .h-step-icon { width: 60px; height: 60px; font-size: 1.2rem; margin: 0 1.5rem 0 0; flex-shrink: 0; }
     }
 
     /* FAQ Accordion Custom */
@@ -258,13 +256,25 @@
       border: 8px solid var(--bg-primary);
     }
     
+    @media (max-width: 1199px) {
+      .modern-image-grid {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .modern-img-1, .modern-img-2 {
+        position: relative;
+        width: 100%;
+        border: none;
+        border-radius: 20px;
+      }
+    }
+    
     @media (max-width: 991px) {
       .modern-image-grid {
-        height: 400px;
         margin-top: 3rem;
       }
-      .modern-img-1 { width: 80%; }
-      .modern-img-2 { width: 65%; right: 5%; }
     }
 
     /* Floating Image & Rotating Badge Section */
@@ -311,7 +321,6 @@
       position: absolute;
       top: 0; left: 0;
       width: 100%; height: 100%;
-      animation: spin 15s linear infinite;
     }
     .badge-icon {
       font-size: 2.5rem;
@@ -339,7 +348,7 @@
     <div class="container">
       <nav class="navbar navbar-expand-lg">
         <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
-          <img src="img/logo-icon.png" alt="Brand Logo" height="36" class="brand-logo-icon"> 
+          <img src="img/logo-icon.svg" alt="Brand Logo" height="42" class="brand-logo-icon"> 
           <span class="brand-text-name fw-bold">ALEX<span class="text-gradient">COPY.</span></span>
         </a>
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -630,7 +639,7 @@
     <!-- 5. CTA -->
     <section class="section-padding services-cta text-center">
       <div class="container animate-on-scroll zoom-in">
-        <h2 class="display-4 fw-bold mb-4 position-relative z-1">Need a custom scope?</h2>
+        <h2 class="display-4 fw-bold mb-4 position-relative z-1 text-white">Need a custom scope?</h2>
         <p class="lead mb-5 max-w-2xl mx-auto position-relative z-1 text-white-50">Every business is different. Book a call and we'll audit your current funnel free of charge.</p>
         <a href="contact.html" class="btn btn-light btn-lg px-5 py-3 fw-bold text-accent position-relative z-1">Audit My Funnel</a>
       </div>
@@ -643,7 +652,7 @@
       <div class="row g-5">
         <div class="col-lg-4">
           <a href="index.html" class="footer-logo">
-          <img src="img/logo-icon.png" alt="AlexCopy Logo" height="36" class="brand-logo-icon">
+          <img src="img/logo-icon.svg" alt="Brand Logo" height="42" class="brand-logo-icon">
           <span class="brand-text-name">ALEX<span class="text-gradient">COPY.</span></span>
         </a>
           <p class="footer-text mt-3">Elite direct response copywriting for businesses that refuse to settle for average conversion rates.</p>
