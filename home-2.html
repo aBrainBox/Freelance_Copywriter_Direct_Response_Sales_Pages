@@ -113,8 +113,8 @@
 
     /* Client Results - Circle Stats */
     .result-circle {
-      width: 150px;
-      height: 150px;
+      width: 180px;
+      height: 180px;
       border-radius: 50%;
       border: 4px dashed var(--accent-color);
       display: flex;
@@ -139,8 +139,30 @@
       color: white !important;
     }
 
-    .result-circle h3 { margin: 0; font-weight: 800; font-size: 3rem; }
-    .result-circle span { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+    .result-circle h3 { 
+      margin: 0; 
+      font-weight: 800; 
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+    }
+    .result-circle h3 span.counter-value {
+      font-size: 4.5rem;
+      line-height: 1;
+      letter-spacing: normal;
+    }
+    .result-circle h3 span.symbol { 
+      font-size: 2.2rem; 
+      margin-left: 4px; 
+      letter-spacing: normal;
+    }
+    .result-circle > span { 
+      font-size: 0.9rem; 
+      text-transform: uppercase; 
+      letter-spacing: 1px; 
+      font-weight: 600; 
+      margin-top: 5px;
+    }
 
     /* Pricing Preview */
     .pricing-minimal {
@@ -300,14 +322,14 @@
         <div class="row text-center">
           <div class="col-md-4 animate-on-scroll fade-up">
             <div class="result-circle">
-              <h3><span class="counter-value" data-target="85">0</span>%</h3>
+              <h3><span class="counter-value" data-target="85">0</span><span class="symbol">%</span></h3>
               <span>Win Rate</span>
             </div>
             <p class="text-secondary px-3">Against existing controls in split tests over the past 24 months.</p>
           </div>
           <div class="col-md-4 animate-on-scroll fade-up delay-200">
             <div class="result-circle">
-              <h3><span class="counter-value" data-target="10">0</span>x</h3>
+              <h3><span class="counter-value" data-target="10">0</span><span class="symbol">X</span></h3>
               <span>Average ROI</span>
             </div>
             <p class="text-secondary px-3">On my copywriting fees for long-form sales page projects.</p>
